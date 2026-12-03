@@ -1,4 +1,4 @@
-Hi, I'm Nava Deep 👋  <br><br>🎓 B.Tech in Mathematics & Computing  <br>🏛 Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat  <br><br>💻 Strong foundation in Mathematics, Algorithms & Problem Solving  <br>📊 Exploring Machine Learning , Deep Learning  and its real-world applications  <br>🤖 Interested in Agentic AI, Artificial General Intelligence, and intelligent systems  <br><br>I enjoy building efficient solutions, understanding systems deeply, and exploring the intersection of mathematics, AI, and computation.
+Hi, I'm Nava Deep 👋  <br><br>🎓 B.Tech in Mathematics & Computing  <br>🏛 Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat  <br><br>💻 Strong foundation in Mathematics, Algorithms & Problem Solving  <br>📊 Exploring Machine Learning , Deep Learning  and its real-world applications,Intersted in Agentic AI <br>
 
 
 # 💻 Tech Stack:
